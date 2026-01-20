@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function event(arr){
+      for(let i=0;i<arr.length;i++){
+        if(Number.isInteger(arr[i]) === true){
+                  if(arr[i]%2===0){
+          console.log(`${arr[i]}`);
+        }
+        }
+      }
+    }
+    let num=+prompt("Nhap so phan tu: ");
+    let array=[];
+    for(let i=0;i<num;i++){
+      array[i]=+prompt(`Nhap phan tu thu ${i+1}: `);
+    }
+    event(array);
+  </script>
+</body>
+</html>

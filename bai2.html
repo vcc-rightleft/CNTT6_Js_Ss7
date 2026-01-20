@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function total(a,b)
+    {
+      if(Number.isInteger(a)===false || Number.isInteger(b)===false){
+        console.log("Dữ liệu không hợp lệ");
+        
+      }else{
+        return a+b;
+      }
+    }
+    let num1=+prompt("Nhap so thu nhat: ");
+    let num2=+prompt("Nhap so thu hai: ");
+    console.log(total(num1,num2));
+
+  </script>
+</body>
+</html>

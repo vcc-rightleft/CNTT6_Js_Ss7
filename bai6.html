@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function isPalindrome(str) {
+    let cleanStr = str.toString().toLowerCase();
+    let reversedStr = cleanStr.split('').reverse().join('');
+    if (cleanStr === reversedStr) {
+        return "La chuoi doi xung";
+    } else {
+        return "Khong phai chuoi doi xung";
+    }
+}
+let test = prompt("Nhap chuoi can kiem tra: ");
+alert(isPalindrome(test)); 
+console.log(isPalindrome(test));
+  </script>
+</body>
+</html>

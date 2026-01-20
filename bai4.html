@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function isPrime(prime) {
+      if (prime < 2) {
+        console.log("Khong phai so nguyen to");
+        return false;
+      }
+      for(let i=2;i<=Math.sqrt(prime);i++){
+        if(prime%i===0){
+          console.log("Khong phai so nguyen to");
+          return false;          
+        }
+      }
+      console.log("La so nguyen to");
+      return true;
+      
+    }
+    let num=+prompt("Nhap so can kiem tra: ");
+    isPrime(num);
+    </script>
+</body>
+</html>

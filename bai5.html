@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function cout(arr) {
+      let count=0;
+      for(let i=0;i<arr.length;i++){
+        if(Number.isInteger(arr[i])===true){
+          if(arr[i]>0){
+            count++;
+          }
+          }
+    }
+    if(count===0){
+      console.log("Khong co so duong trong mang");
+    }else{
+      console.log(`Co ${count} so duong trong mang`);
+    }
+    
+  }
+
+  let a=+prompt("Nhap so phan tu: ");
+  let array=[];
+  for(let i=0;i<a;i++){
+    array[i]=+prompt(`Nhap phan tu thu ${i+1}: `);
+  }
+  cout(array);
+  </script>
+</body>
+</html>
